@@ -41,7 +41,6 @@ Full-stack software engineer and IT project manager focused on **React**, **Type
 
 - **1st Place** — Ironhack IT SkillSprint Hackathon (`Ween`, Web Development + AI Track · Apr 2026)
 - **1st Place** — UNEC Incubator & IDDA B2B Solutions Hackathon (4,000 AZN Grant · Dec 2025)
-- **1st Place** — UNEC Incubator "Yaşıl Qarabağ" Hackathon (`AgriSense`, 4,000 AZN Grant · Dec 2025)
 - **3rd Place** — GAMEPONSJAM Vol. 5 (`Overnight Appraisal`, Enthuzone Studio · Oct 2026)
 
 ---
