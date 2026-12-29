@@ -78,6 +78,8 @@ Full-stack software engineer and IT project manager focused on **React**, **Type
 ---
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=kenanqafarov&show_icons=true&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=7C3AED&icon_color=22D3EE&text_color=C9D1D9" alt="Kenan Gafarov GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenanqafarov&layout=compact&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=7C3AED&text_color=C9D1D9" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kenanqafarov&theme=github_dark" alt="Kenan Gafarov GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kenanqafarov&theme=github_dark" alt="Top Languages" />
+  <br />
+  <img height="165" src="https://streak-stats.demolab.com/?user=kenanqafarov&background=0D1117&border=30363D&ring=7C3AED&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak" />
 </div>
