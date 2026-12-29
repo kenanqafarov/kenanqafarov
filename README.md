@@ -20,7 +20,6 @@ Full-stack software engineer and IT project manager focused on **React**, **Type
 
 - **Lead Web Developer** — Architected and delivered end-to-end CRM/ERP web systems with React & Spring Boot.
 - **Co-founder & Team Lead @ Enthuzone Studio** — Leading a 5-person startup and game development team.
-- **Founder & Director @ CoperaTech** — UK-registered cross-border e-commerce venture (`coperatech.com`).
 - **Academic & Community** — PASHA Bank "Əlaçı" & UNEC TOP-15 Scholar · Former Vice President @ UNEC Digital Volunteers · COP29 Presidential Certificate of Appreciation.
 
 ---
